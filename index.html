@@ -45,6 +45,15 @@
     --bg: #fbf3f3; --accent: #a4122b;
   }
 
+  * {
+      scrollbar-width: none;      /* Firefox, Chrome, Edge, Safari */
+      -ms-overflow-style: none;   /* Alte IE-/Edge-Versionen */
+    }
+
+    *::-webkit-scrollbar {
+      display: none;             /* WebKit und ältere Chromium-Versionen */
+    }
+
   * { box-sizing: border-box; }
   body {
     margin: 0; background: var(--bg); color: var(--fg);
@@ -74,7 +83,7 @@
   td:first-child { font-weight: 600; }
   .todo { color: var(--muted); font-style: italic; }
   footer { margin-top: 3rem; margin-bottom: 3rem; color: var(--muted); font-size: .85rem; text-align: center; }
-  .sources { color: var(--muted); font-size: .85rem; text-align: center;}
+  .sources { color: var(--muted); font-size: .85rem; text-align: center; word-break: break-all;}
   .lang { display: none; }
   .lang.active, #start.active { display: block; }
   .flip {
@@ -587,7 +596,7 @@
   </button>
 
   <h2>Quellen</h2>
-  <ul>
+  <ul class="sources">
     <p>[1] https://commons.wikimedia.org/wiki/File:Flag_of_Papua_New_Guinea.svg#/media/File:Flag_of_Papua_New_Guinea.svg</p>
     <li>
       <a href="https://apics-online.info/surveys/22">
